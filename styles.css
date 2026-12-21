@@ -1,3 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* Define global variables at the top of your CSS file */
+:root {
+  --primary-color: #372323;
+  --accent-color: #9e2828;
+  --text-dark: #45539d;
+  --base-spacing: 1rem;
+  --main-font: 'Courier New', monospace;
+  --heading-font: 'Playfair Display', serif;
+  --background-color: #e1d8d4;
+}
+
 /* CSS Reset */
 *,
 *::before,
@@ -8,14 +21,32 @@
 /* Global Styles */
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: var(--main-font);
     line-height: 1.5;
+    background-color: var(--background-color);
 }
 
 /* Header & Navigation */
 header {
-    background-color: #f8f8f8;
-    padding: 1rem;
+    background-color: var(--background-color);
+    text-align: center;
+    padding: calc(var(--base-spacing) * 2);
+        color: var(--accent-color);
+        font-family: var(--heading-font);
+    }
+
+nav {
+    border-bottom: 1px solid var(--accent-color);
+    padding-bottom: 10px;
+    width: 45%;
+    margin: 0 auto;
+}
+
+nav a:hover {
+    color: var(--primary-color);
+    :focus-visible {
+        color: var(--primary-color);
+    }   
 }
 
 nav ul {
@@ -31,32 +62,47 @@ nav ul li {
 
 nav ul li a {
     text-decoration: none;
-    color: #333;
+    color: var(--accent-color);
 }
 
 /* Main Content */
 main {
-    padding: 2rem;
+    padding: calc(var(--base-spacing) * 2);
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+main h2 {
+        color: var(--accent-color);
+        font-family: var(--heading-font);
+}
+
+main p {
+    color: var(--text-dark);
 }
 
 section {
-    margin-bottom: 2rem;
+    margin-bottom: calc(var(--base-spacing) * 2);
 }
 
 article {
-    margin-bottom: 2rem;
+    margin-bottom: calc(var(--base-spacing) * 2);
 }
 
 /* Photo Gallery */
 #film img {
-    margin-bottom: 1rem;
+    margin-bottom: var(--base-spacing);
+    max-width: 100%;
+    height: auto;
 }
 
 /* Footer */
 footer {
-    background-color: #f8f8f8;
-    padding: 1rem;
+    background-color: var(--primary-color);
+    color: white;
+    padding: var(--base-spacing);
     text-align: center;
+    font-family: var(--main-font);
 }
 
 /* Media Queries */
@@ -68,15 +114,8 @@ footer {
     }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 480px) {
     main {
-        padding: 1rem;
-    }
-}
-
-@media (max-width: 768px) {
-    #film img {
-        width: 100%;
-        height: auto;
+        text-align: center;
     }
 }
