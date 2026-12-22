@@ -23,3 +23,4 @@ created a one paged website displaying my film from my travels. Also included an
 Learned that images are usually large, use Sqoosh to compress file size for optimal performance across the web. Relearned main, section, h1-h3. Learned the usefulness of creating a root so website can be cohesive and when changing colors the whole site will update due to these root properties. 
 
 ## Live Website
+https://nicole-alex8.github.io/wd102-week01-film-journal/
